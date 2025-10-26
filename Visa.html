@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مساعدة في التأشيرات - الرواد ترافيل</title>
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/nlogo.svg" type="image/svg+xml">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="top">
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+
+    <div class="overlay" data-overlay></div>
+
+    <div class="header-top">
+      <div class="container">
+
+        <a href="tel:+201101065965" class="helpline-box">
+
+          <div class="icon-box">
+            <ion-icon name="call-outline"></ion-icon>
+          </div>
+
+          <div class="wrapper">
+            <p class="helpline-title">للتواصل</p>
+
+            <p class="helpline-number">+20 (11)01065965</p>
+          </div>
+
+        </a>
+
+        <a href="./index.html" class="logo">
+          <img width="100px" src="./assets/images/logo-blue.svg" alt="Tourly logo">
+        </a>
+
+        <div class="header-btn-group">
+
+          <button class="nav-open-btn" aria-label="Open Menu" data-nav-open-btn>
+            <ion-icon name="menu-outline"></ion-icon>
+          </button>
+
+        </div>
+
+      </div>
+    </div>
+
+    <div class="header-bottom">
+      <div class="container">
+
+        <ul class="social-list">
+
+          <li>
+            <a href="https://www.facebook.com/profile.php?id=61564212100036" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+        <nav class="navbar" data-navbar>
+
+          <div class="navbar-top">
+
+            <a href="./index.html" class="logo">
+              <img src="./assets/images/logo-blue.svg" alt="Tourly logo">
+            </a>
+
+            <button class="nav-close-btn" aria-label="Close Menu" data-nav-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+          </div>
+
+          <ul class="navbar-list">
+
+            <li>
+              <a href="./index.html" class="navbar-link" data-nav-link>الرئيسية</a>
+            </li>
+
+            <li>
+              <a href="./index.html#tour-search" class="navbar-link" data-nav-link>حجوزات الفنادق</a>
+            </li>
+
+            <li>
+              <a href="./FlightSearch.html" class="navbar-link" data-nav-link>حجوزات الطيران</a>
+            </li>
+
+            <li>
+              <a href="./Train.html" class="navbar-link" data-nav-link>حجوزات القطار</a>
+            </li>
+
+            <li>
+              <a href="./Visa.html" class="navbar-link active" data-nav-link>مساعدة في التأشيرات</a>
+            </li>
+
+            <li>
+              <a href="./index.html#contact" class="navbar-link" data-nav-link>اتصل بنا</a>
+            </li>
+
+          </ul>
+
+        </nav>
+
+        <button id="btn-primary" class="btn btn-primary">تواصل معنا الان للحجز</button>
+
+      </div>
+    </div>
+
+  </header>
+
+  <main>
+    <article>
+
+      <!-- 
+        - #TOUR SEARCH
+      -->
+      <section id="tour-search" class="tour-search" style="padding-top: 150px;">
+        <div class="container">
+          <h2 class="h2 section-title" style="color: white; text-align: center; margin-bottom: 30px;">طلب مساعدة في التأشيرة</h2>
+          <form id="visa-search-form" class="tour-search-form">
+            <div class="input-wrapper">
+              <label for="fullname" class="input-label">الاسم الكامل*</label>
+              <input type="text" name="fullname" id="fullname" required placeholder="أدخل الاسم الكامل" class="input-field">
+            </div>
+
+            <div class="input-wrapper">
+              <label for="passport" class="input-label">رقم جواز السفر*</label>
+              <input type="text" name="passport" id="passport" required placeholder="أدخل رقم جواز السفر" class="input-field">
+            </div>
+
+            <div class="input-wrapper">
+              <label for="visa-type" class="input-label">نوع التأشيرة*</label>
+              <select name="visa-type" id="visa-type" required class="input-field">
+                <option value="">اختر نوع التأشيرة</option>
+                <option value="سياحية">تأشيرة سياحية</option>
+                <option value="حج">تأشيرة حج</option>
+                <option value="عمرة">تأشيرة عمرة</option>
+                <option value="زيارة">تأشيرة زيارة</option>
+                <option value="عمل">تأشيرة عمل</option>
+              </select>
+            </div>
+
+            <div class="input-wrapper">
+              <label for="country" class="input-label">الدولة المطلوبة*</label>
+              <input type="text" name="country" id="country" required placeholder="الدولة التي تريد السفر إليها" class="input-field">
+            </div>
+
+            <div class="input-wrapper">
+              <label for="checkin" class="input-label">تاريخ السفر المتوقع*</label>
+              <input type="date" name="checkin" id="checkin" required class="input-field">
+            </div>
+
+            <button type="button" id="inquire-visa-btn" class="btn btn-secondary">استفسار الآن</button>
+          </form>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- 
+    - #GO TO TOP
+  -->
+
+  <a href="#top" class="go-top" data-go-top>
+    <ion-icon name="chevron-up-outline"></ion-icon>
+  </a>
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - visa search js
+  -->
+  <script>
+    document.getElementById("inquire-visa-btn").addEventListener("click", function() {
+      // Get form data
+      var fullname = document.getElementById("fullname").value;
+      var passport = document.getElementById("passport").value;
+      var visaType = document.getElementById("visa-type").value;
+      var country = document.getElementById("country").value;
+      var checkin = document.getElementById("checkin").value;
+
+      // Construct WhatsApp message text
+      var message = "طلب مساعدة في التأشيرة\n";
+      message += "الاسم الكامل: " + fullname + "\n";
+      message += "رقم جواز السفر: " + passport + "\n";
+      message += "نوع التأشيرة: " + visaType + "\n";
+      message += "الدولة المطلوبة: " + country + "\n";
+      message += "تاريخ السفر المتوقع: " + checkin;
+
+      // Construct WhatsApp message URL
+      var whatsappURL = "https://api.whatsapp.com/send?phone=201101065965&text=" + encodeURIComponent(message);
+
+      // Open WhatsApp in a new tab
+      window.open(whatsappURL, '_blank');
+    });
+  </script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

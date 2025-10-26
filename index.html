@@ -5,12 +5,12 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tourly - Travel agancy</title>
+  <title>الرواد ترافيل </title>
 
   <!-- 
     - favicon
   -->
-  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="./assets/images/nlogo.svg" type="image/svg+xml">
 
   <!-- 
     - custom css link
@@ -40,29 +40,29 @@
     <div class="header-top">
       <div class="container">
 
-        <a href="tel:+01123456790" class="helpline-box">
+        <a href="tel:+01101065965" class="helpline-box">
 
           <div class="icon-box">
             <ion-icon name="call-outline"></ion-icon>
           </div>
 
           <div class="wrapper">
-            <p class="helpline-title">For Further Inquires :</p>
+            <p class="helpline-title">للتواصل</p>
 
-            <p class="helpline-number">+01 (123) 4567 90</p>
+            <p class="helpline-number">+20 (11)01065965</p>
           </div>
 
         </a>
 
         <a href="#" class="logo">
-          <img src="./assets/images/logo.svg" alt="Tourly logo">
+          <img width="100px" src="./assets/images/logo-blue.svg" alt="Tourly logo">
         </a>
 
         <div class="header-btn-group">
 
-          <button class="search-btn" aria-label="Search">
-            <ion-icon name="search"></ion-icon>
-          </button>
+          <!-- <button class="search-btn" aria-label="Search"> -->
+            <!-- <ion-icon name="search"></ion-icon>
+          </button> -->
 
           <button class="nav-open-btn" aria-label="Open Menu" data-nav-open-btn>
             <ion-icon name="menu-outline"></ion-icon>
@@ -79,12 +79,14 @@
         <ul class="social-list">
 
           <li>
-            <a href="#" class="social-link">
+            <!-- link for the page  -->
+            <a href="https://www.facebook.com/profile.php?id=61564212100036" class="social-link">
               <ion-icon name="logo-facebook"></ion-icon>
             </a>
           </li>
 
-          <li>
+          <!-- <li>
+
             <a href="#" class="social-link">
               <ion-icon name="logo-twitter"></ion-icon>
             </a>
@@ -94,7 +96,7 @@
             <a href="#" class="social-link">
               <ion-icon name="logo-youtube"></ion-icon>
             </a>
-          </li>
+          </li> -->
 
         </ul>
 
@@ -115,34 +117,37 @@
           <ul class="navbar-list">
 
             <li>
-              <a href="#home" class="navbar-link" data-nav-link>home</a>
+            <!-- link for the page  -->
+
+              <a href="#home" class="navbar-link" data-nav-link>الرئيسية</a>
             </li>
 
             <li>
-              <a href="#" class="navbar-link" data-nav-link>about us</a>
+              <a href="#tour-search" class="navbar-link" data-nav-link>حجوزات الفنادق</a>
             </li>
 
             <li>
-              <a href="#destination" class="navbar-link" data-nav-link>destination</a>
+              <a href="./FlightSearch.html" class="navbar-link" data-nav-link>حجوزات الطيران</a>
             </li>
 
             <li>
-              <a href="#package" class="navbar-link" data-nav-link>packages</a>
+              <a href="./Train.html" class="navbar-link" data-nav-link>حجوزات القطار</a>
             </li>
 
             <li>
-              <a href="#gallery" class="navbar-link" data-nav-link>gallery</a>
+              <a href="./Visa.html" class="navbar-link" data-nav-link>مساعدة في التأشيرات</a>
             </li>
 
             <li>
-              <a href="#contact" class="navbar-link" data-nav-link>contact us</a>
+              <a href="#contact" class="navbar-link" data-nav-link>اتصل بنا</a>
             </li>
 
           </ul>
 
         </nav>
+            <!-- link for the wats   -->
 
-        <button class="btn btn-primary">Book Now</button>
+        <button id="btn-primary" class="btn btn-primary">تواصل معنا الان للحجز</button>
 
       </div>
     </div>
@@ -163,20 +168,14 @@
       <section class="hero" id="home">
         <div class="container">
 
-          <h2 class="h1 hero-title">Journey to explore world</h2>
+          <h2 class="h1 hero-title">خدمات السفر لزوار المملكة العربية السعودية والسياحه الداخليه والطيران بأفضل الأسعار</h2>
 
           <p class="hero-text">
-            Ac mi duis mollis. Sapiente? Scelerisque quae, penatibus? Suscipit class corporis nostra rem quos
-            voluptatibus habitant?
-            Fames, vivamus minim nemo enim, gravida lobortis quasi, eum.
+
+            مرحبًا بكم في موقعنا الإلكتروني، حيث نقدم خدمات السفر لزوار المملكة العربية السعودية بأفضل الأسعار. يمكنكم البحث عن تواريخ سفركم والوجهات المطلوبة للعثور على رحلات الطيران، الفنادق، والخدمات الأخرى.
+
           </p>
 
-          <div class="btn-group">
-            <button class="btn btn-primary">Learn more</button>
-
-            <button class="btn btn-secondary">Book now</button>
-          </div>
-
         </div>
       </section>
 
@@ -184,49 +183,48 @@
 
 
 
-      <!-- 
+<!--       
         - #TOUR SEARCH
       -->
-
-      <section class="tour-search">
+      <section id="tour-search" class="tour-search">
         <div class="container">
-
-          <form action="" class="tour-search-form">
-
+          <form id="tour-search-form" class="tour-search-form">
             <div class="input-wrapper">
-              <label for="destination" class="input-label">Search Destination*</label>
-
-              <input type="text" name="destination" id="destination" required placeholder="Enter Destination"
-                class="input-field">
+              <label for="destination" class="input-label">وجهة البحث*</label>
+              <input type="text" name="destination" id="destination" required placeholder="أدخل الوجهة" class="input-field">
             </div>
-
+      
+            <!-- Add input field for hotel name -->
             <div class="input-wrapper">
-              <label for="people" class="input-label">Pax Number*</label>
-
-              <input type="number" name="people" id="people" required placeholder="No.of People" class="input-field">
+              <label for="hotel" class="input-label">اسم الفندق</label>
+              <input type="text" name="hotel" id="hotel" placeholder="أدخل اسم الفندق" class="input-field">
             </div>
-
+      
             <div class="input-wrapper">
-              <label for="checkin" class="input-label">Checkin Date**</label>
-
+              <label for="people" class="input-label">عدد الأشخاص*</label>
+              <input type="number" name="people" id="people" required placeholder="عدد الأشخاص" class="input-field">
+            </div>
+      
+            <div class="input-wrapper">
+              <label for="checkin" class="input-label">تاريخ الوصول**</label>
               <input type="date" name="checkin" id="checkin" required class="input-field">
             </div>
-
+      
             <div class="input-wrapper">
-              <label for="checkout" class="input-label">Checkout Date*</label>
-
+              <label for="checkout" class="input-label">تاريخ المغادرة*</label>
               <input type="date" name="checkout" id="checkout" required class="input-field">
             </div>
-
-            <button type="submit" class="btn btn-secondary">Inquire now</button>
-
+      
+            <button type="button" id="inquire-btn" class="btn btn-secondary">استفسار الآن</button>
           </form>
-
         </div>
       </section>
+      
+      
 
-
-
+<br/><br/>
+<br/><br/>
+<br/><br/>
 
 
       <!-- 
@@ -236,14 +234,14 @@
       <section class="popular" id="destination">
         <div class="container">
 
-          <p class="section-subtitle">Uncover place</p>
+          <p class="section-subtitle">الوجهات </p>
 
-          <h2 class="h2 section-title">Popular destination</h2>
+          <h2 class="h2 section-title">الوجهات الشهيرة</h2>
 
           <p class="section-text">
-            Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium.
-            Sit ornare
-            mollitia tenetur, aptent.
+            
+استكشف الوجهات السياحية الشهيرة والمحبوبة في المملكة العربية السعودية من خلال هذا القسم.
+
           </p>
 
           <ul class="popular-list">
@@ -252,7 +250,7 @@
               <div class="popular-card">
 
                 <figure class="card-img">
-                  <img src="./assets/images/popular-1.jpg" alt="San miguel, italy" loading="lazy">
+                  <img src="./assets/images/kabba.jpg" alt="مكة المكرمة" loading="lazy">
                 </figure>
 
                 <div class="card-content">
@@ -266,15 +264,55 @@
                   </div>
 
                   <p class="card-subtitle">
-                    <a href="#">Italy</a>
+                    <a href="#">مكة المكرمة</a>
                   </p>
 
                   <h3 class="h3 card-title">
-                    <a href="#">San miguel</a>
+                    <a href="#">Makkah (Mecca)</a>
                   </h3>
 
                   <p class="card-text">
-                    Fusce hic augue velit wisi ips quibusdam pariatur, iusto.
+                    المكان المقدس للمسلمين حول العالم، حيث يأتون لأداء الحج والعمرة
+                    <br/>
+                  </p>
+
+                </div>
+
+              </div>
+            </li>
+
+
+
+
+            <li>
+              <div class="popular-card">
+
+                <figure class="card-img">
+                  <img src="./assets/images/madinah.jpg" alt="المدينة المنورة" loading="lazy">
+                </figure>
+
+                <div class="card-content">
+
+                  <div class="card-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                  </div>
+
+                  <p class="card-subtitle">
+                    <a href="#">المدينة المنورة</a>
+                  </p>
+
+                  <h3 class="h3 card-title">
+                    <a href="#">Al Madinah (Medina)</a>
+                  </h3>
+
+                  <p class="card-text">
+          
+مكان آخر ذو أهمية دينية كبيرة، حيث يوجد المسجد النبوي وقبر النبي محمد صلى الله عليه وسلم.
+<br/>
                   </p>
 
                 </div>
@@ -286,7 +324,7 @@
               <div class="popular-card">
 
                 <figure class="card-img">
-                  <img src="./assets/images/popular-2.jpg" alt="Burj khalifa, dubai" loading="lazy">
+                  <img src="./assets/images/popular-3.jpg" alt="جدة" loading="lazy">
                 </figure>
 
                 <div class="card-content">
@@ -300,49 +338,17 @@
                   </div>
 
                   <p class="card-subtitle">
-                    <a href="#">Dubai</a>
+                    <a href="#">جدة</a>
                   </p>
 
                   <h3 class="h3 card-title">
-                    <a href="#">Burj khalifa</a>
+                    <a href="#">Jeddah</a>
                   </h3>
 
                   <p class="card-text">
-                    Fusce hic augue velit wisi ips quibusdam pariatur, iusto.
-                  </p>
-
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="popular-card">
-
-                <figure class="card-img">
-                  <img src="./assets/images/popular-3.jpg" alt="Kyoto temple, japan" loading="lazy">
-                </figure>
-
-                <div class="card-content">
-
-                  <div class="card-rating">
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                    <ion-icon name="star"></ion-icon>
-                  </div>
-
-                  <p class="card-subtitle">
-                    <a href="#">Japan</a>
-                  </p>
-
-                  <h3 class="h3 card-title">
-                    <a href="#">Kyoto temple</a>
-                  </h3>
-
-                  <p class="card-text">
-                    Fusce hic augue velit wisi ips quibusdam pariatur, iusto.
+                
+مدينة ساحلية حديثة وتجارية، تشتهر بشواطئها الجميلة وأسواقها التقليدية.
+<br/>
                   </p>
 
                 </div>
@@ -352,8 +358,7 @@
 
           </ul>
 
-          <button class="btn btn-primary">More destintion</button>
-
+     
         </div>
       </section>
 
@@ -368,18 +373,17 @@
       <section class="package" id="package">
         <div class="container">
 
-          <p class="section-subtitle">Popular Packeges</p>
+          <p class="section-subtitle">اشهر الوجهات السياحية</p>
 
-          <h2 class="h2 section-title">Checkout Our Packeges</h2>
+          <h2 class="h2 section-title">الوجهات السياحية</h2>
 
           <p class="section-text">
-            Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium.
-            Sit ornare
-            mollitia tenetur, aptent.
+
+            تفضل بزيارة الوجهات السياحية الأكثر شهرة في المملكة العربية السعودية واستكشاف جمالها الطبيعي وتراثها الثقافي. اكتشف المعالم السياحية البارزة واستمتع بتجربة فريدة من نوعها في كل وجهة.           
           </p>
 
           <ul class="package-list">
-
+<!-- 
             <li>
               <div class="package-card">
 
@@ -452,31 +456,81 @@
                 </div>
 
               </div>
-            </li>
+            </li> -->
 
             <li>
               <div class="package-card">
+                <figure class="card-banner">
+                  <img src="./assets/images/kabba2.jpg" width="290px" height="380px" alt="Experience The Great Holiday On Beach" loading="lazy">
+                </figure>
+                <div class="card-content">
+                  <h3 class="h3 card-title">تجربة رائعة في مكة المكرمة</h3>
+                  <p class="card-text">
+                    استمتع بإقامة لا تُنسى في قلب مكة المكرمة، حيث تلتقي الروحانية بالتاريخ والجمال الطبيعي بالتراث الثقافي. استكشف أروقة المسجد الحرام وتجول في أسواق باب السلام وباب الشهداء، ثم ارتوي من جمال الطبيعة في جبل عرفات ومشعر منى.
+                  </p>
+
+                  <ul class="card-meta-list">
+                    <li class="card-meta-item">
+                      <div class="meta-box">
+                        <ion-icon name="time"></ion-icon>
+                        <p class="text">3 أيام / 2  ليالٍ</p>
+                      </div>
+                    </li>
+                    <li class="card-meta-item">
+                      <div class="meta-box">
+                        <ion-icon name="people"></ion-icon>
+                        <p class="text">عدد الأشخاص: 2</p>
+                      </div>
+                    </li>
+                    <li class="card-meta-item">
+                      <div class="meta-box">
+                        <ion-icon name="location"></ion-icon>
+                        <p class="text">مكة المكرمة</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="card-price">
+                  <div class="wrapper">
+                    <p class="reviews">(25 تقييم)</p>
+                    <div class="card-rating">
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                    </div>
+                  </div>
+                  <!-- <p class="price">$750 <span>/ للشخص الواحد</span></p> -->
+                  <button class="btn btn-secondary">احجز الآن</button>
+                </div>
+              </div>
+            </li>
+            
+
+
+
+            <li>
+              <div class="package-card card2">
 
                 <figure class="card-banner">
-                  <img src="./assets/images/packege-2.jpg" alt="Summer Holiday To The Oxolotan River" loading="lazy">
+                  <img src="./assets/images/madinah2.jpg" alt="madinah" loading="lazy">
                 </figure>
 
                 <div class="card-content">
 
-                  <h3 class="h3 card-title">Summer Holiday To The Oxolotan River</h3>
+                  <h3 class="h3 card-title">تجربة رائعة في المدينة المنوره</h3>
 
                   <p class="card-text">
-                    Laoreet, voluptatum nihil dolor esse quaerat mattis explicabo maiores, est aliquet porttitor! Eaque,
-                    cras, aspernatur.
-                  </p>
-
+  اكتشف جمال وسحر المدينة المنورة، المكان الذي يحتضن تاريخاً عريقاً وروحانية مفعمة بالسلام والطمأنينة. استمتع بزيارة المسجد النبوي الشريف وقبر النبي محمد صلى الله عليه وسلم، واستكشف الأسواق التقليدية والمناطق الطبيعية الخلابة مثل جبل أحد .
+</p>
                   <ul class="card-meta-list">
 
                     <li class="card-meta-item">
                       <div class="meta-box">
                         <ion-icon name="time"></ion-icon>
 
-                        <p class="text">7D/6N</p>
+                        <p class="text">4 ايام</p>
                       </div>
                     </li>
 
@@ -484,7 +538,7 @@
                       <div class="meta-box">
                         <ion-icon name="people"></ion-icon>
 
-                        <p class="text">pax: 10</p>
+                        <p class="text">pax: 2</p>
                       </div>
                     </li>
 
@@ -492,7 +546,7 @@
                       <div class="meta-box">
                         <ion-icon name="location"></ion-icon>
 
-                        <p class="text">Malaysia</p>
+                        <p class="text">المدينة المنوره</p>
                       </div>
                     </li>
 
@@ -521,7 +575,7 @@
                     <span>/ per person</span>
                   </p>
 
-                  <button class="btn btn-secondary">Book Now</button>
+                  <button class="btn btn-secondary">احجزالان</button>
 
                 </div>
 
@@ -529,79 +583,74 @@
             </li>
 
             <li>
-              <div class="package-card">
-
+              <div class="package-card card3">
+            
                 <figure class="card-banner">
-                  <img src="./assets/images/packege-3.jpg" alt="Santorini Island's Weekend Vacation" loading="lazy">
+                  <img src="./assets/images/jed2.jpg" alt="Jeddah" loading="lazy">
                 </figure>
-
+            
                 <div class="card-content">
-
-                  <h3 class="h3 card-title">Santorini Island's Weekend Vacation</h3>
-
+            
+                  <h3 class="h3 card-title">رحلة استكشاف جدة</h3>
+            
                   <p class="card-text">
-                    Laoreet, voluptatum nihil dolor esse quaerat mattis explicabo maiores, est aliquet porttitor! Eaque,
-                    cras, aspernatur.
+                    استمتع بزيارة مدينة جدة الساحلية الجميلة، حيث يمكنك الاستمتاع بالشواطئ الرملية الرائعة والأنشطة المائية الممتعة. تجول في أسواق جدة التقليدية واستمتع بتجربة الطعام اللذيذ في المطاعم الفاخرة.
                   </p>
-
                   <ul class="card-meta-list">
-
+            
                     <li class="card-meta-item">
                       <div class="meta-box">
                         <ion-icon name="time"></ion-icon>
-
-                        <p class="text">7D/6N</p>
+                        <p class="text">4D/3N</p>
                       </div>
                     </li>
-
+            
                     <li class="card-meta-item">
                       <div class="meta-box">
                         <ion-icon name="people"></ion-icon>
-
-                        <p class="text">pax: 10</p>
+                        <p class="text">pax: 2</p>
                       </div>
                     </li>
-
+            
                     <li class="card-meta-item">
                       <div class="meta-box">
                         <ion-icon name="location"></ion-icon>
-
-                        <p class="text">Malaysia</p>
+                        <p class="text">جدة</p>
                       </div>
                     </li>
-
+            
                   </ul>
-
+            
                 </div>
-
+            
                 <div class="card-price">
-
+            
                   <div class="wrapper">
-
-                    <p class="reviews">(40 reviews)</p>
-
+            
+                    <p class="reviews">(15 تقييم)</p>
+            
                     <div class="card-rating">
                       <ion-icon name="star"></ion-icon>
                       <ion-icon name="star"></ion-icon>
                       <ion-icon name="star"></ion-icon>
                       <ion-icon name="star"></ion-icon>
-                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star-half"></ion-icon>
                     </div>
-
+            
                   </div>
-
+            
                   <p class="price">
-                    $660
-                    <span>/ per person</span>
+                    $650
+                    <span>/ للشخص الواحد</span>
                   </p>
-
-                  <button class="btn btn-secondary">Book Now</button>
-
+            
+                  <button class="btn btn-secondary">احجزالان</button>
+            
                 </div>
-
+            
               </div>
             </li>
-
+            
           </ul>
 
           <button class="btn btn-primary">View All Packages</button>
@@ -620,45 +669,44 @@
       <section class="gallery" id="gallery">
         <div class="container">
 
-          <p class="section-subtitle">Photo Gallery</p>
+          <p class="section-subtitle">صور من المسافرين</p>
 
-          <h2 class="h2 section-title">Photo's From Travellers</h2>
+          <h2 class="h2 section-title">الصور من قبل المسافرين</h2>
 
           <p class="section-text">
-            Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium.
-            Sit ornare
-            mollitia tenetur, aptent.
+            انظر إلى الصور الرائعة التي قام بها المسافرون الآخرون واحصل على إلهام لرحلتك القادمة. استمتع بالمناظر الطبيعية الخلابة والثقافات المختلفة من جميع أنحاء المملكة العربية السعودية.
           </p>
+
 
           <ul class="gallery-list">
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-1.jpg" alt="Gallery image">
+                <img src="./assets/images/Photo's From Travellers-2.jpg"  alt="Gallery image">
               </figure>
             </li>
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-2.jpg" alt="Gallery image">
+                <img src="./assets/images/Photo's From Travellers-3.jpg" alt="Gallery image">
               </figure>
             </li>
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-3.jpg" alt="Gallery image">
+                <img src="./assets/images/clock.jpg"  alt="Gallery image">
               </figure>
             </li>
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-4.jpg" alt="Gallery image">
+                <img src="./assets/images/madinah.jpg" alt="Gallery image">
               </figure>
             </li>
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-5.jpg" alt="Gallery image">
+                <img src="./assets/images/kabba.jpg" alt="Gallery image">
               </figure>
             </li>
 
@@ -677,26 +725,20 @@
 
       <section class="cta" id="contact">
         <div class="container">
-
+      
           <div class="cta-content">
-            <p class="section-subtitle">Call To Action</p>
-
-            <h2 class="h2 section-title">Ready For Unforgatable Travel. Remember Us!</h2>
-
+            <h2 class="h2 section-title">هل أنت مستعد لرحلة لا تُنسى؟ تذكرنا!</h2>
+      
             <p class="section-text">
-              Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque
-              laudantium. Sit ornare
-              mollitia tenetur, aptent.
+              استعد لرحلة لا تُنسى في أجمل وجهات المملكة العربية السعودية. انضم إلينا الآن واحجز تجربة سفر تترك ذكريات لا تُنسى.
             </p>
           </div>
-
-          <button class="btn btn-secondary">Contact Us !</button>
-
+      
+          <a href="https://api.whatsapp.com/send?phone=201101065965" class="btn btn-secondary">تواصل معنا!</a>
+      
         </div>
       </section>
-
-    </article>
-  </main>
+      
 
 
 
@@ -714,13 +756,12 @@
         <div class="footer-brand">
 
           <a href="#" class="logo">
-            <img src="./assets/images/logo.svg" alt="Tourly logo">
+            <img src="./assets/images/company-logo.jpg" alt="Tourly logo">
           </a>
 
           <p class="footer-text">
-            Urna ratione ante harum provident, eleifend, vulputate molestiae proin fringilla, praesentium magna conubia
-            at
-            perferendis, pretium, aenean aut ultrices.
+            
+       كلمنا ونرسلك افضل الاسعار للطيران والفنادق
           </p>
 
         </div>
@@ -730,7 +771,7 @@
           <h4 class="contact-title">Contact Us</h4>
 
           <p class="contact-text">
-            Feel free to contact and reach us !!
+       كلمنا ونرسلك افضل الاسعار للطيران والفنادق
           </p>
 
           <ul>
@@ -738,38 +779,38 @@
             <li class="contact-item">
               <ion-icon name="call-outline"></ion-icon>
 
-              <a href="tel:+01123456790" class="contact-link">+01 (123) 4567 90</a>
+              <a href="tel:+201101065965" class="contact-link">+20 11 0106 5965</a>
             </li>
 
             <li class="contact-item">
               <ion-icon name="mail-outline"></ion-icon>
 
-              <a href="mailto:info.tourly.com" class="contact-link">info.tourly.com</a>
+              <a href="mailto:alrowad.shebin1@gmail.com" class="contact-link">alrowad.shebin1@gmail.com</a>
             </li>
 
             <li class="contact-item">
               <ion-icon name="location-outline"></ion-icon>
 
-              <address>3146 Koontz, California</address>
+              <address>شبين الكوم</address>
             </li>
 
           </ul>
 
         </div>
 
-        <div class="footer-form">
+        <!-- <div class="footer-form">
 
           <p class="form-text">
             Subscribe our newsletter for more update & news !!
-          </p>
+          </p> -->
 
-          <form action="" class="form-wrapper">
+          <!-- <form action="" class="form-wrapper">
             <input type="email" name="email" class="input-field" placeholder="Enter Your Email" required>
 
             <button type="submit" class="btn btn-secondary">Subscribe</button>
-          </form>
+          </form> -->
 
-        </div>
+        <!-- </div> -->
 
       </div>
     </div>
@@ -778,7 +819,7 @@
       <div class="container">
 
         <p class="copyright">
-          &copy; 2022 <a href="">codewithsadee</a>. All rights reserved
+          &copy; 2025 <a href="">رواد ترافيل</a>. All rights reserved
         </p>
 
         <ul class="footer-bottom-list">

@@ -23,14 +23,14 @@ alt = Tourly logo
 aria-label = Close Menu
 <ion-icon name="close-outline"></ion-icon>
 
-home
-about us
-destination
-packages
+home 
+about us 
+destination 
+services  
 gallery
 contact us
 
-Book Now
+Book Now => link to wats app 
 
 
 
